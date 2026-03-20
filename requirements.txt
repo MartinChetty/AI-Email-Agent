@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-community
+python-dotenv
+langchain_ollama
+streamlit
